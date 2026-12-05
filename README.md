@@ -33,11 +33,12 @@ Como funciona
 	3.	Se há sinais de perigo ou pedido de medicamento, o agente responde com uma mensagem fixa de encaminhamento, antes de qualquer modelo de IA.
 	4.	Nos outros casos, o agente procura na base de conhecimento os trechos relevantes e responde com a fonte e o aviso de saúde.
 	5.	A página bloqueia respostas que contenham doses ou nomes de medicamentos
-
-  ##MEMBROS DA EQUIPA E FUNÇÃO 
+	
+	 ##MEMBROS DA EQUIPA E FUNÇÃO 
   1-Levi Manuel Alberto—->Configuração do Agente no N8N
   2-Ramos Brito Fernando—->Testes com Utilizadores 
   3-Gonçalves Pinto Domingos—-> Coordenação e Relatório 
   4-Matondo Alberto Maurício Desenvolvimento da Página Web
   5-Elisa Miguel Adolfo—-> Contato co
   os profissionais de saúde( na recolha de dados)
+
