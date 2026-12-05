@@ -137,6 +137,23 @@
     <article class="vidro stat"><b>cerca de 75%</b><p>Na região africana, cerca de 75% das mortes por malária são de crianças menores de 5 anos.</p><small>OMS, 04/12/2025</small></article>
   </section>
   <div class="faixa" aria-hidden="true"><div id="faixa">FERVA A ÁGUA · LAVE AS MÃOS · DURMA DEBAIXO DE MOSQUITEIRO · USE A LATRINA · COM FEBRE, FAÇA O TESTE CEDO · AO PRIMEIRO SINAL DE PERIGO, UNIDADE DE SAÚDE · </div></div>
+  <section id="video">
+    <h2>Veja o vídeo</h2>
+    <div class="vidro" style="padding:10px">
+      <video id="vid" controls preload="none" playsinline style="width:100%;border-radius:12px;display:block;background:#000">
+        <source src="video.mp4" type="video/mp4">
+        O seu navegador não consegue mostrar o vídeo.
+      </video>
+    </div>
+    <script>
+    /* capa do vídeo: tenta video-capa com várias extensões, para funcionar seja .jpg, .jpeg, .png ou .webp */
+    (function () {
+      var v = document.getElementById("vid"), c = ["video-capa.jpg", "video-capa.jpeg", "video-capa.png", "video-capa.webp"];
+      function t(i) { if (i >= c.length) return; var im = new Image(); im.onload = function () { v.poster = c[i]; }; im.onerror = function () { t(i + 1); }; im.src = c[i]; }
+      t(0);
+    })();
+    </script>
+  </section>
   <section id="doencas"><h2>Duas doenças, dois cuidados</h2><div class="duas">
     <article class="vidro doenca"><span class="via">Água e fezes</span><h3>Cólera</h3>
       <p>Apanha-se ao beber água ou comer comida contaminada com uma bactéria. <strong>Previna-se:</strong> água segura, mãos lavadas com sabão e água, latrina.</p>
@@ -367,7 +384,7 @@ somBtn.onclick = () => {
 // ##  Ponham os ficheiros na mesma pasta do index.html e mudem os nomes.   ##
 // ##  Usem imagens SEM TEXTO, de preferência 1600x900 e abaixo de 400 KB.  ##
 // ###########################################################################
-const FUNDOS = ["fundo-1.jpg", "fundo-2.jpg", "fundo-3.jpg", "fundo-4.jpg"];
+const FUNDOS = ["fundo-1.jpg", "fundo-2.jpg", "fundo-3.jpg"];
 const INTERVALO_MS = 5000;
 
 const fundo = document.getElementById("fundo");
